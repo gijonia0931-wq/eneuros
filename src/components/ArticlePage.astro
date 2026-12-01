@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import ArticleList from './ArticleList.astro';
+import VideoReel from './VideoReel.astro';
 import { TITULAR } from '../site';
 import { temaDe } from '../temas';
 interface Props {
@@ -51,6 +52,7 @@ const jsonLd = [{
     </header>
     <slot />
   </article>
+  <VideoReel />
   {calculadora && (
     <aside class="calc-cta prose">
       <span class="calc-cta-icono" aria-hidden="true">🧮</span>

@@ -10,6 +10,7 @@ export const NAV = [
   { href: '/datos/', label: 'Datos al día', icono: '📊' },
   { href: '/actualidad/', label: 'Actualidad', icono: '🗞️' },
   { href: '/guias/', label: 'Guías', icono: '📘' },
+  { href: '/como-ganan-dinero-realmente/', label: 'Cómo ganan dinero', icono: '💰' },
 ];
 
 // Google AdSense. Pon aquí tu ID de editor ("ca-pub-" y 16 cifras, lo ves en AdSense > Cuenta > Información de la cuenta).

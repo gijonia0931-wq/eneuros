@@ -1,0 +1,53 @@
+---
+// Vídeo vertical de Manuel. Solo carga la portada (con lazy load); el vídeo se descarga cuando alguien pulsa "play".
+import { reelsDe, type Reel } from '../videos';
+interface Props { ruta?: string; reel?: Reel }
+const lista = Astro.props.reel ? [Astro.props.reel] : reelsDe(Astro.props.ruta ?? Astro.url.pathname);
+const abs = (p: string) => new URL(p, Astro.site).href;
+---
+{lista.map((r) => (
+  <aside class="reel section" aria-label={`Vídeo: ${r.titulo}`}>
+    <a class="reel-video" href={`/videos/${r.slug}.mp4`} data-reel={`/videos/${r.slug}.mp4`} data-poster={`/videos/${r.slug}.jpg`}>
+      <img src={`/videos/${r.slug}.jpg`} alt={`Portada del vídeo: ${r.titulo}`} width="720" height="1280" loading="lazy" decoding="async" />
+      <span class="reel-play" aria-hidden="true">▶</span>
+      <span class="sr-only">Ver el vídeo</span>
+    </a>
+    <div class="reel-texto">
+      <span class="reel-chip">🎬 En vídeo · {r.segundos} s</span>
+      <h2>{r.titulo}</h2>
+      <p>{r.descripcion}</p>
+      <p class="reel-pie">Con Manuel, nuestro personaje de los vídeos cortos. Síguenos en Instagram y TikTok para ver los nuevos.</p>
+    </div>
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'VideoObject',
+      name: r.titulo,
+      description: r.descripcion,
+      thumbnailUrl: abs(`/videos/${r.slug}.jpg`),
+      contentUrl: abs(`/videos/${r.slug}.mp4`),
+      uploadDate: `${r.fecha}T12:00:00+01:00`,
+      duration: `PT${r.segundos}S`,
+      inLanguage: 'es-ES',
+    })} />
+  </aside>
+))}
+<script>
+  // Al pulsar la portada, se cambia por el vídeo y empieza a sonar.
+  document.querySelectorAll<HTMLAnchorElement>('a[data-reel]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const v = document.createElement('video');
+      v.src = a.dataset.reel!;
+      v.poster = a.dataset.poster!;
+      v.controls = true;
+      v.playsInline = true;
+      v.autoplay = true;
+      v.preload = 'auto';
+      v.width = 720;
+      v.height = 1280;
+      v.className = 'reel-video';
+      a.replaceWith(v);
+      v.play().catch(() => {});
+    });
+  });
+</script>
