@@ -282,3 +282,31 @@ a.tema-chip:hover { filter: brightness(.96); }
 .site-footer { background: #0f2e22; color: #b9d3c5; border-top: 0; }
 .site-footer a { color: #d6e8dd; }
 .site-footer strong { color: #fff; }
+
+/* Vídeos cortos de Manuel (vertical 9:16) */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.reel { display: flex; gap: 24px; align-items: center; max-width: 760px; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 18px; }
+.reel-video { position: relative; display: block; flex: 0 0 auto; width: 240px; aspect-ratio: 9 / 16; height: auto; border-radius: 14px; overflow: hidden; background: #000; }
+.reel-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
+video.reel-video { object-fit: contain; }
+.reel-play { position: absolute; left: 50%; top: 58%; transform: translate(-50%, -50%); width: 64px; height: 64px; border-radius: 50%; background: rgba(15, 81, 50, .92); color: #fff; display: grid; place-items: center; font-size: 1.6rem; padding-left: 5px; box-shadow: 0 6px 20px rgba(0, 0, 0, .3); transition: transform .15s; }
+a.reel-video:hover .reel-play { transform: translate(-50%, -50%) scale(1.08); }
+.reel-chip { display: inline-block; font-size: .8rem; font-weight: 600; color: var(--brand); background: var(--brand-soft); border-radius: 999px; padding: 3px 12px; }
+.reel-texto h2 { margin: 10px 0 8px; font-size: 1.45rem; }
+.reel-texto p { margin: 0 0 10px; color: var(--muted); }
+.reel-texto .reel-pie { font-size: .85rem; margin: 0; }
+@media (max-width: 600px) {
+  .reel { flex-direction: column; align-items: stretch; text-align: left; padding: 14px; }
+  .reel-video { width: min(260px, 100%); margin: 0 auto; }
+}
+
+/* Serie de YouTube "Cómo ganan dinero realmente" (16:9) */
+.yt-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.yt-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.yt-video { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; padding: 0; margin: 0; background: #000; cursor: pointer; }
+.yt-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.yt-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; border-radius: 12px; background: #e62117; color: #fff; display: grid; place-items: center; font-size: 1.4rem; }
+.yt-texto { padding: 16px 18px 18px; }
+.yt-texto h2 { margin: 0 0 6px; font-size: 1.2rem; }
+.yt-texto p { margin: 0 0 8px; color: var(--muted); font-size: .95rem; }
+.yt-texto time { color: var(--muted); font-size: .82rem; }

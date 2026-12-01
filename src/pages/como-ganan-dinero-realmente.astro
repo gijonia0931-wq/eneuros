@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import { CANAL, SERIE } from '../youtube';
+const fmt = new Intl.DateTimeFormat('es-ES', { dateStyle: 'long' });
+const jsonLd = SERIE.map((v) => ({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: v.titulo,
+  description: v.descripcion,
+  thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
+  embedUrl: `https://www.youtube-nocookie.com/embed/${v.id}`,
+  uploadDate: `${v.fecha}T12:00:00+01:00`,
+  inLanguage: 'es-ES',
+}));
+---
+<Base
+  title="Cómo ganan dinero realmente"
+  description="Serie de vídeos que explica, con humor y en euros, cómo ganan dinero de verdad las empresas, las apps y los negocios que usas cada día."
+  jsonLd={jsonLd}
+  noindex={SERIE.length === 0}
+>
+  <header class="pagina-cabecera">
+    <span class="pagina-icono" aria-hidden="true">💰</span>
+    <div>
+      <h1>Cómo ganan dinero realmente</h1>
+      <p class="lead">¿De dónde sale el dinero de las empresas, las apps y los negocios que usas cada día? Lo contamos con humor y con números, en la serie de vídeos de nuestro canal de YouTube {CANAL.nombre}.</p>
+    </div>
+  </header>
+
+  {SERIE.length > 0 ? (
+    <div class="yt-grid section">
+      {SERIE.map((v) => (
+        <article class="yt-card">
+          <button type="button" class="yt-video" data-yt={v.id} aria-label={`Ver el vídeo: ${v.titulo}`}>
+            <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <span class="yt-play" aria-hidden="true">▶</span>
+          </button>
+          <div class="yt-texto">
+            <h2>{v.titulo}</h2>
+            <p>{v.descripcion}</p>
+            <time datetime={v.fecha}>{fmt.format(new Date(v.fecha))}</time>
+          </div>
+        </article>
+      ))}
+    </div>
+  ) : (
+    <p class="empty section">🎬 El primer episodio llega muy pronto. {CANAL.url ? <>Mientras tanto, <a href={CANAL.url} rel="noopener">suscríbete al canal {CANAL.nombre}</a> para no perdértelo.</> : 'Vuelve en unos días.'}</p>
+  )}
+
+  {CANAL.url && SERIE.length > 0 && (
+    <p class="section"><a class="btn" href={CANAL.url} rel="noopener">Ver el canal {CANAL.nombre} en YouTube →</a></p>
+  )}
+
+  <section class="section prose">
+    <h2>De qué va la serie</h2>
+    <p>Cada episodio coge un negocio que todos conocemos y lo desmonta: de dónde salen los ingresos, qué parte se queda la empresa y qué parte acabas pagando tú. Sin tecnicismos y con algo de humor, porque la economía se entiende mejor cuando te ríes un poco.</p>
+    <p>Si quieres hacer tus propias cuentas, tienes nuestras <a href="/calculadoras/">calculadoras</a> y las <a href="/guias/">guías</a> para entender la hipoteca, la nómina, el alquiler o la factura de la luz.</p>
+  </section>
+</Base>
+
+<script>
+  // Los vídeos de YouTube solo se cargan al pulsar (más rápido y sin cookies de YouTube hasta entonces).
+  document.querySelectorAll<HTMLButtonElement>('button[data-yt]').forEach((b) => {
+    b.addEventListener('click', () => {
+      const f = document.createElement('iframe');
+      f.src = `https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;
+      f.title = b.getAttribute('aria-label') ?? 'Vídeo de YouTube';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.allowFullscreen = true;
+      f.className = 'yt-video';
+      b.replaceWith(f);
+    });
+  });
+</script>

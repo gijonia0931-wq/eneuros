@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import VideoReel from '../../components/VideoReel.astro';
 import { EURIBOR } from '../../site';
 import { calcularHipoteca, cuotaMensual, euros, eurosRedondo, porcentaje } from '../../calc/hipoteca';
 
@@ -121,6 +122,8 @@ const ESCENARIOS = [-1, -0.5, 0, 0.5, 1];
     </details>
     <p class="calc-nota">Resultados orientativos. No incluyen seguros, comisiones ni los gastos de compra de la vivienda, y tu banco puede redondear de otra forma. Para decidir, pide siempre la Ficha Europea de Información Normalizada (FEIN) de tu oferta.</p>
   </section>
+
+  <VideoReel />
 
   <article class="section prose">
     <h2>Cómo usar la calculadora</h2>

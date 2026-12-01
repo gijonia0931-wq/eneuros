@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import VideoReel from '../../components/VideoReel.astro';
 import { IMPUESTOS_LUZ } from '../../site';
 import { factura, type DatosFactura, type Tarifa } from '../../calc/luz';
 import { euros, porcentaje } from '../../calc/formato';
@@ -137,6 +138,8 @@ const val = (t: Tarifa, k: keyof typeof DEFECTO) => num((t as Record<string, num
   <section class="section prose">
     <p class="calc-nota">Resultado orientativo con los impuestos de {IMPUESTOS_LUZ.actualizado} (impuesto eléctrico del {porcentaje(5.11)} e IVA del {IMPUESTOS_LUZ.iva} %). No incluye el bono social, descuentos promocionales ni servicios añadidos que cobre tu compañía. En el PVPC el precio cambia cada hora, así que el resultado es tan bueno como el precio medio que pongas.</p>
   </section>
+
+  <VideoReel />
 
   <article class="section prose">
     <h2>Dónde encontrar cada dato en tu factura</h2>
