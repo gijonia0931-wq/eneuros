@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import VideoReel from '../../components/VideoReel.astro';
 import { INDICES_ALQUILER as IND, TOPE_ALQUILER as TOPE } from '../../site';
 import { actualizarAlquiler } from '../../calc/alquiler';
 import { euros, porcentaje } from '../../calc/formato';
@@ -92,6 +93,8 @@ const ejemplos = [
   <section class="section prose">
     <p class="calc-nota">Resultado orientativo. Si tu contrato tiene cláusulas poco claras o no estás de acuerdo con la subida, consulta la oficina de vivienda de tu comunidad autónoma.</p>
   </section>
+
+  <VideoReel />
 
   <article class="section prose">
     <h2>Cómo usar la calculadora</h2>

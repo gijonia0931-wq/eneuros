@@ -36,6 +36,14 @@ export const REELS: Reel[] = [
     paginas: ['/actualidad/ipc-noviembre-2026/', '/actualidad/revalorizacion-pensiones-2027/', '/actualidad/subida-pensiones-2027/'],
   },
   {
+    slug: 'manuel-irpf-caseros-alquiler',
+    titulo: '¿Tu casero te baja el alquiler? Hacienda le premia',
+    descripcion: 'Desde el 1 de diciembre de 2026, el casero que baja la renta más de un 5 % al renovar con el mismo inquilino no paga IRPF por ese alquiler. Si la mantiene tributa por la mitad y si la sube más de un 20 %, la reducción cae al 15 %. Ejemplo en euros con un piso de 900 €.',
+    fecha: '2026-12-03',
+    segundos: 54,
+    paginas: ['/actualidad/', '/actualidad/reduccion-irpf-caseros-bajar-alquiler/', '/actualidad/deduccion-alquiler-irpf-inquilinos/', '/actualidad/decretos-vivienda-convalidacion/', '/guias/actualizar-alquiler-ipc/', '/guias/cuanto-alquiler-puedo-pagar/', '/calculadoras/alquiler-ipc/'],
+  },
+  {
     slug: 'manuel-paro-noviembre',
     titulo: 'El paro baja, pero se pierden 11.035 empleos',
     descripcion: 'En noviembre el paro bajó en 4.234 personas, pero la Seguridad Social perdió 11.035 afiliados por el fin de la temporada en la hostelería. Qué revisar si se te acaba el contrato: finiquito y prestación por desempleo.',
