@@ -36,6 +36,14 @@ export const REELS: Reel[] = [
     paginas: ['/actualidad/ipc-noviembre-2026/', '/actualidad/revalorizacion-pensiones-2027/', '/actualidad/subida-pensiones-2027/'],
   },
   {
+    slug: 'manuel-precio-vivienda',
+    titulo: 'Tu piso cuesta 24.000 € más que hace un año',
+    descripcion: 'El INE confirma que la vivienda subió un 11,9 % en el tercer trimestre de 2026 (usada +12,1 %, nueva +10,4 %). Con un piso de 200.000 € de hace un año: unos 7.000 € más de ahorro antes de firmar y casi 92 € más de hipoteca al mes.',
+    fecha: '2026-12-04',
+    segundos: 50,
+    paginas: ['/actualidad/', '/actualidad/precio-vivienda-tercer-trimestre-2026/', '/actualidad/precio-vivienda-alquiler-municipios/', '/actualidad/compraventa-viviendas-septiembre-2026/', '/calculadoras/hipoteca/', '/guias/gastos-de-comprar-una-vivienda/', '/guias/como-se-calcula-la-cuota-de-la-hipoteca/'],
+  },
+  {
     slug: 'manuel-irpf-caseros-alquiler',
     titulo: '¿Tu casero te baja el alquiler? Hacienda le premia',
     descripcion: 'Desde el 1 de diciembre de 2026, el casero que baja la renta más de un 5 % al renovar con el mismo inquilino no paga IRPF por ese alquiler. Si la mantiene tributa por la mitad y si la sube más de un 20 %, la reducción cae al 15 %. Ejemplo en euros con un piso de 900 €.',
