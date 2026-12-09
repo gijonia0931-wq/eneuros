@@ -12,6 +12,30 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-sueldos-precios',
+    titulo: 'Tu sueldo sube menos que los precios',
+    descripcion: 'El INE confirma que el salario por hora subió un 2,8 % en el tercer trimestre de 2026, la menor subida en un año, mientras el IPC estaba entre el 4,3 % y el 4,9 %. Con 2.000 € netos faltan unos 34 € al mes para no perder poder adquisitivo.',
+    fecha: '2026-12-09',
+    segundos: 44,
+    paginas: ['/actualidad/', '/actualidad/coste-laboral-tercer-trimestre-2026/', '/actualidad/ipc-noviembre-2026/', '/calculadoras/sueldo-neto/', '/guias/sueldo-bruto-a-neto/', '/guias/que-es-el-ipc/', '/guias/regla-50-30-20/'],
+  },
+  {
+    slug: 'manuel-rebaja-gasolina',
+    titulo: '¿Se acaba la rebaja de la gasolina?',
+    descripcion: 'Las rebajas de impuestos a la energía han costado 3.473 millones de marzo a octubre, casi tres cuartas partes en carburantes. La rebaja de 20 céntimos ahorra unos 13 € por depósito de 55 litros y está garantizada hasta el 31 de diciembre; para enero no hay nada decidido.',
+    fecha: '2026-12-08',
+    segundos: 42,
+    paginas: ['/actualidad/', '/actualidad/rebajas-fiscales-energia-coste-2026/', '/actualidad/precio-carburantes-noviembre-2026/'],
+  },
+  {
+    slug: 'manuel-factura-luz-noviembre',
+    titulo: 'Tu luz cuesta 34 € más que hace un año',
+    descripcion: 'El recibo PVPC del usuario medio llegó a 114,95 € en noviembre de 2026, según Facua: 34 € más que hace un año (+42 %) y el más caro desde 2022. Por qué sube, por qué el IVA sigue en el 21 % y cuánto ahorras llevando la lavadora a las horas valle.',
+    fecha: '2026-12-07',
+    segundos: 44,
+    paginas: ['/actualidad/', '/actualidad/factura-luz-noviembre-2026/', '/actualidad/factura-luz-octubre-2026/', '/datos/precio-luz-hoy/', '/calculadoras/factura-luz/', '/guias/tramos-horarios-luz/', '/guias/como-leer-la-factura-de-la-luz/'],
+  },
+  {
     slug: 'manuel-factura-luz',
     titulo: '¿Por qué tu luz es tan cara?',
     descripcion: 'Manuel descubre por qué su factura de la luz cambia tanto: con la tarifa regulada (PVPC) el precio cambia cada hora, y poner la lavadora a otra hora se nota.',
