@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import VideoReel from '../../components/VideoReel.astro';
 import { calcularSueldo, type DatosSueldo } from '../../calc/sueldo';
 import { euros, eurosRedondo, porcentaje } from '../../calc/formato';
 
@@ -109,6 +110,8 @@ const TABLA = [15000, 18000, 20000, 25000, 30000, 35000, 40000, 50000, 60000];
   <section class="section prose">
     <p class="calc-nota">Resultado orientativo para trabajadores por cuenta ajena en el régimen general, con el algoritmo oficial de retenciones de 2026 de la Agencia Tributaria. No incluye casos especiales como Ceuta, Melilla o La Palma, pensiones compensatorias, ascendientes a cargo ni hipotecas anteriores a 2013. Tu empresa puede aplicar una retención algo distinta si tiene datos que aquí no se piden.</p>
   </section>
+
+  <VideoReel />
 
   <article class="section prose">
     <h2>Qué te descuentan de la nómina</h2>
