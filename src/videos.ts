@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-ingreso-minimo-vital',
+    titulo: '32.000 hogares pierden el ingreso mínimo vital en un mes',
+    descripcion: 'En noviembre de 2026 el ingreso mínimo vital llega a 879.214 hogares (2,71 millones de personas), pero hay 32.060 hogares menos que en octubre por las revisiones de ingresos. Cuánto se cobra (733,60 € al mes una persona sola) y el complemento por hijo, que se cobra aunque no tengas el IMV.',
+    fecha: '2026-12-10',
+    segundos: 55,
+    paginas: ['/actualidad/', '/actualidad/ingreso-minimo-vital-noviembre-2026/', '/guias/fondo-de-emergencia/', '/guias/regla-50-30-20/', '/guias/tramos-irpf/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-sueldos-precios',
     titulo: 'Tu sueldo sube menos que los precios',
     descripcion: 'El INE confirma que el salario por hora subió un 2,8 % en el tercer trimestre de 2026, la menor subida en un año, mientras el IPC estaba entre el 4,3 % y el 4,9 %. Con 2.000 € netos faltan unos 34 € al mes para no perder poder adquisitivo.',
