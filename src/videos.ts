@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-ciberestafas-bancos',
+    titulo: '¿Te roban con un SMS falso? El banco debe devolvértelo al día siguiente',
+    descripcion: 'La justicia europea (TJUE, asunto C-70/25) obliga al banco a devolver el dinero de una operación no autorizada como tarde al final del día hábil siguiente, aunque alegue negligencia grave. Asufin denuncia que siete bancos no lo cumplen. Ejemplo con 3.000 € y los pasos para reclamar: banco, denuncia, reclamación por escrito y Banco de España.',
+    fecha: '2026-12-11',
+    segundos: 57,
+    paginas: ['/actualidad/', '/actualidad/ciberestafas-bancos-devolver-dinero/', '/guias/fondo-de-emergencia/', '/guias/depositos-y-cuentas-remuneradas/'],
+  },
+  {
     slug: 'manuel-ingreso-minimo-vital',
     titulo: '32.000 hogares pierden el ingreso mínimo vital en un mes',
     descripcion: 'En noviembre de 2026 el ingreso mínimo vital llega a 879.214 hogares (2,71 millones de personas), pero hay 32.060 hogares menos que en octubre por las revisiones de ingresos. Cuánto se cobra (733,60 € al mes una persona sola) y el complemento por hijo, que se cobra aunque no tengas el IMV.',
