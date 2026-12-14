@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-renta-antes-31-diciembre',
+    titulo: 'Paga menos en la renta: 3 trucos antes del 31 de diciembre',
+    descripcion: 'Lo que hagas antes del 31 de diciembre de 2026 cuenta en la renta que presentarás en 2027. Plan de pensiones (hasta 1.500 €, unos 450 € de ahorro con base de 20.000 a 35.000 €), donativos (donar 250 € cuesta 50 €) y coche eléctrico, placas solares u obras de eficiencia (del 10 al 40 %). Y por qué no conviene comprar nada solo por la deducción.',
+    fecha: '2026-12-14',
+    segundos: 55,
+    paginas: ['/actualidad/', '/actualidad/pagar-menos-irpf-antes-31-diciembre-2026/', '/actualidad/deduccion-alquiler-irpf-inquilinos/', '/guias/tramos-irpf/', '/guias/retenciones-irpf-nomina/', '/guias/amortizar-hipoteca-cuota-o-plazo/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-ciberestafas-bancos',
     titulo: '¿Te roban con un SMS falso? El banco debe devolvértelo al día siguiente',
     descripcion: 'La justicia europea (TJUE, asunto C-70/25) obliga al banco a devolver el dinero de una operación no autorizada como tarde al final del día hábil siguiente, aunque alegue negligencia grave. Asufin denuncia que siete bancos no lo cumplen. Ejemplo con 3.000 € y los pasos para reclamar: banco, denuncia, reclamación por escrito y Banco de España.',
