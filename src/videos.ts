@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-irav-noviembre',
+    titulo: '¿Cuánto te pueden subir el alquiler? Máximo un 2 %',
+    descripcion: 'El INE rebaja el IPC de noviembre de 2026 al 4 % y el índice de alquileres (IRAV) baja al 2,32 %, pero manda el tope del 2 % hasta finales de 2027: sin tu acuerdo, el casero no puede subirte más, aunque tu contrato diga IPC. En un alquiler de 900 €, 18 € más al mes (con el IPC serían 36). Y las pensiones suben un 3,5 % en enero.',
+    fecha: '2026-12-15',
+    segundos: 52,
+    paginas: ['/actualidad/', '/actualidad/irav-noviembre-2026/', '/actualidad/irav-octubre-2026/', '/actualidad/ipc-noviembre-2026/', '/actualidad/decretos-vivienda-convalidacion/', '/guias/actualizar-alquiler-ipc/', '/guias/que-es-el-ipc/', '/calculadoras/alquiler-ipc/'],
+  },
+  {
     slug: 'manuel-renta-antes-31-diciembre',
     titulo: 'Paga menos en la renta: 3 trucos antes del 31 de diciembre',
     descripcion: 'Lo que hagas antes del 31 de diciembre de 2026 cuenta en la renta que presentarás en 2027. Plan de pensiones (hasta 1.500 €, unos 450 € de ahorro con base de 20.000 a 35.000 €), donativos (donar 250 € cuesta 50 €) y coche eléctrico, placas solares u obras de eficiencia (del 10 al 40 %). Y por qué no conviene comprar nada solo por la deducción.',
