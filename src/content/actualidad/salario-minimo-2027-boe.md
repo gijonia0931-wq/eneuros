@@ -6,7 +6,7 @@ date: 2026-11-20
 
 Ya no es un borrador. El **Boletín Oficial del Estado** publicó el jueves 19 de noviembre de 2026 el **Real Decreto 1013/2026**, de 18 de noviembre, que fija el **salario mínimo interprofesional (SMI) de 2027** en **1.286 euros brutos al mes**, o **42,87 euros al día**. El Consejo de Ministros lo había aprobado el martes 17, y el propio decreto dice que supone **un incremento del 5,3 %** sobre las cuantías de 2026.
 
-La cifra final es la misma que la del borrador que contamos en [salario mínimo 2027: Trabajo propone 1.286 euros](/actualidad/salario-minimo-2027-1286-euros/), y queda aprobada antes de las elecciones del 29 de noviembre.
+La cifra final es la misma que la del borrador que presentó el Ministerio de Trabajo a principios de noviembre, y queda aprobada antes de las elecciones del 29 de noviembre.
 
 ## Las cifras oficiales
 
