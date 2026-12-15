@@ -5,12 +5,13 @@ export const SITE = {
     'Calculadoras, datos oficiales al día y explicaciones claras sobre hipotecas, sueldos, alquiler, luz e inflación en España.',
 };
 
+// "Cómo ganan dinero" (/como-ganan-dinero-realmente/) vuelve al menú en cuanto SERIE (src/youtube.ts) tenga vídeos:
+// una sección vacía en el menú principal da imagen de web a medio hacer (AdSense lo penaliza).
 export const NAV = [
   { href: '/calculadoras/', label: 'Calculadoras', icono: '🧮' },
   { href: '/datos/', label: 'Datos al día', icono: '📊' },
   { href: '/actualidad/', label: 'Actualidad', icono: '🗞️' },
   { href: '/guias/', label: 'Guías', icono: '📘' },
-  { href: '/como-ganan-dinero-realmente/', label: 'Cómo ganan dinero', icono: '💰' },
 ];
 
 // Google AdSense. Pon aquí tu ID de editor ("ca-pub-" y 16 cifras, lo ves en AdSense > Cuenta > Información de la cuenta).
@@ -19,10 +20,10 @@ export const NAV = [
 export const ADSENSE = { client: 'ca-pub-5135223922581195' };
 
 // Último Euríbor a 12 meses oficial (media mensual, Banco de España). Actualizar cada mes.
-export const EURIBOR = { valor: 3.239, mes: 'octubre de 2026' };
+export const EURIBOR = { valor: 3.314, mes: 'noviembre de 2026' };
 
 // Últimos índices del INE para actualizar alquileres (tasa anual, %). Actualizar cada mes.
-export const INDICES_ALQUILER = { ipc: 4.9, irav: 2.54, mes: 'septiembre de 2026' };
+export const INDICES_ALQUILER = { ipc: 4.0, irav: 2.32, mes: 'noviembre de 2026' };
 
 // Tope extraordinario a las subidas de alquiler (Real Decreto-ley 29/2026). Si el Congreso no lo convalida
 // o deja de estar en vigor, pon `vigente: false` y la calculadora volverá a la regla general.
@@ -54,15 +55,15 @@ export const DATOS = [
     valor: `${EURIBOR.valor.toLocaleString('es-ES', { minimumFractionDigits: 3 })} %`,
     detalle: `Media de ${EURIBOR.mes}. Es el índice con el que se revisan la mayoría de hipotecas variables.`,
     fuente: 'Banco de España',
-    articulo: '/actualidad/euribor-octubre-2026/',
+    articulo: '/actualidad/euribor-noviembre-2026/',
     calculadora: 'hipoteca',
   },
   {
     title: 'IPC (inflación)',
-    valor: `${INDICES_ALQUILER.ipc.toLocaleString('es-ES')} %`,
+    valor: `${INDICES_ALQUILER.ipc.toLocaleString('es-ES', { minimumFractionDigits: 1 })} %`,
     detalle: `Tasa anual de ${INDICES_ALQUILER.mes}. Mide cuánto han subido los precios en un año.`,
     fuente: 'INE',
-    articulo: '/actualidad/ipc-septiembre-2026/',
+    articulo: '/actualidad/irav-noviembre-2026/',
     calculadora: 'alquiler-ipc',
   },
   {
@@ -70,15 +71,15 @@ export const DATOS = [
     valor: `${INDICES_ALQUILER.irav.toLocaleString('es-ES')} %`,
     detalle: `Dato de ${INDICES_ALQUILER.mes}. Es el tope de subida anual de los alquileres firmados desde mayo de 2023.`,
     fuente: 'INE',
-    articulo: '/guias/actualizar-alquiler-ipc/',
+    articulo: '/actualidad/irav-noviembre-2026/',
     calculadora: 'alquiler-ipc',
   },
   {
     title: 'Factura de la luz (PVPC)',
-    valor: '111,75 €',
-    detalle: 'Recibo de octubre de 2026 de un usuario medio con tarifa regulada (4,4 kW y 366 kWh al mes).',
+    valor: '114,95 €',
+    detalle: 'Recibo de noviembre de 2026 de un usuario medio con tarifa regulada (4,4 kW y 366 kWh al mes).',
     fuente: 'Facua-Consumidores en Acción',
-    articulo: '/actualidad/factura-luz-octubre-2026/',
+    articulo: '/actualidad/factura-luz-noviembre-2026/',
     calculadora: 'factura-luz',
   },
   {
