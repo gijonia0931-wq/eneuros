@@ -14,4 +14,18 @@ import { CALCULADORAS } from '../../site';
   <div class="grid section">
     {CALCULADORAS.map((c) => <CalcCard calc={c} />)}
   </div>
+  <section class="section prose">
+    <h2>Cómo funcionan nuestras calculadoras</h2>
+    <p>Todas las calculadoras de eneuros hacen las cuentas en tu propio navegador: no te pedimos registro ni guardamos los datos que escribes. Cada una viene con los últimos datos oficiales ya puestos (el Euríbor del Banco de España, el IPC y el índice de alquileres del INE, las tablas de IRPF y Seguridad Social de 2026), así que solo tienes que cambiar lo que sea distinto en tu caso.</p>
+    <p>Debajo de cada calculadora explicamos la fórmula que usa, con un ejemplo en euros, para que puedas comprobar el resultado a mano y entender de dónde sale cada cifra. Si quieres ir más allá, cada una enlaza a las guías de su tema.</p>
+    <h2>Cuál usar en cada caso</h2>
+    <ul>
+      <li><strong>Vas a firmar o revisar una hipoteca:</strong> la <a href="/calculadoras/hipoteca/">calculadora de hipoteca</a> te da la cuota, los intereses totales y cuánto cambia si el Euríbor sube o baja. Antes, lee <a href="/guias/hipoteca-fija-variable-o-mixta/">fija, variable o mixta</a>.</li>
+      <li><strong>Te toca actualizar el alquiler:</strong> la <a href="/calculadoras/alquiler-ipc/">calculadora de alquiler</a> aplica el IPC, el IRAV o el tope del 2 % según la fecha de tu contrato. Lo explicamos en <a href="/guias/actualizar-alquiler-ipc/">la subida anual del alquiler</a>.</li>
+      <li><strong>Te ofrecen un sueldo en bruto:</strong> la <a href="/calculadoras/sueldo-neto/">calculadora de sueldo neto</a> descuenta IRPF y Seguridad Social y te dice cuánto llega a tu cuenta en 12 o 14 pagas.</li>
+      <li><strong>Dudas entre PVPC y mercado libre:</strong> la <a href="/calculadoras/factura-luz/">calculadora de la factura de la luz</a> compara las dos según tu consumo y tu potencia.</li>
+      <li><strong>Quieres saber cuánto crecerán tus ahorros:</strong> la <a href="/calculadoras/interes-compuesto/">calculadora de interés compuesto</a> muestra año a año lo que aportas y lo que ganas.</li>
+    </ul>
+    <p>Los resultados son orientativos: sirven para hacerte una idea y comparar opciones, pero no sustituyen la oferta vinculante de un banco ni el cálculo de tu empresa o de Hacienda.</p>
+  </section>
 </Base>
