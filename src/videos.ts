@@ -89,7 +89,7 @@ export const REELS: Reel[] = [
     descripcion: 'El IPC de noviembre baja al 4,1 % y deja casi cerrada la subida de las pensiones de 2027: un 3,5 %. Manuel y su padre lo echan en euros.',
     fecha: '2026-11-27',
     segundos: 58,
-    paginas: ['/actualidad/ipc-noviembre-2026/', '/actualidad/revalorizacion-pensiones-2027/', '/actualidad/subida-pensiones-2027/'],
+    paginas: ['/actualidad/ipc-noviembre-2026/', '/actualidad/revalorizacion-pensiones-2027/'],
   },
   {
     slug: 'manuel-precio-vivienda',

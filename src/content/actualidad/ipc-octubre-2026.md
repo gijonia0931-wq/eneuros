@@ -60,7 +60,7 @@ Además, mientras siga vigente el Real Decreto-ley 29/2026, si casero e inquilin
 
 - **Mediados de noviembre**: el INE confirmará el dato de octubre, con el desglose por grupos (electricidad, carburantes, alimentos…) y el IRAV.
 - **Rebaja de los carburantes en diciembre**: según el decreto energético, la rebaja fiscal de diciembre será de 13 céntimos por litro, o de 20 si el IPC de la gasolina o el gasóleo de octubre sube más de un 15 % interanual. Lo sabremos con el dato definitivo (lo contamos en [precio de los carburantes en octubre](/actualidad/precio-carburantes-octubre-2026/)).
-- **Pensiones de 2027**: la subida se calcula con la media del IPC de diciembre a noviembre, así que habrá que esperar al dato de noviembre (lo explicamos en [la subida de las pensiones en 2027](/actualidad/subida-pensiones-2027/)).
+- **Pensiones de 2027**: la subida se calcula con la media del IPC de diciembre a noviembre, así que habrá que esperar al dato de noviembre (lo explicamos en [la subida de las pensiones en 2027](/actualidad/revalorizacion-pensiones-2027/)).
 
 ## Preguntas frecuentes
 
