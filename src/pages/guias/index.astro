@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ArticleList from '../../components/ArticleList.astro';
+import VideoReel from '../../components/VideoReel.astro';
 import { publicados } from '../../lib';
 import { TEMAS_GUIAS } from '../../site';
 import { temaDe } from '../../temas';
@@ -19,6 +20,7 @@ if (otras.length) temas.push({ titulo: 'Otras guías', items: otras });
       <p class="lead">Guías claras sobre hipotecas, impuestos, ahorro, alquiler y facturas en España, con ejemplos en euros.</p>
     </div>
   </header>
+  <VideoReel />
   {temas.length === 0 && <div class="section"><ArticleList items={[]} base="/guias/" empty="Pronto publicaremos las primeras guías." /></div>}
   {temas.map((t) => (
     <section class="section">
