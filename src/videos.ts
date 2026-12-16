@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-cuanto-se-cobra-paro',
+    titulo: '¿Cuánto se cobra de paro? El cálculo en un minuto',
+    descripcion: 'El SEPE hace la media de tu base de cotización de los últimos 6 meses y paga el 70 % el primer medio año y el 60 % después, con topes de 2026: máximo 1.225 € sin hijos, 1.400 € con uno y 1.575 € con dos o más, y mínimo 560 €. Con una base de 1.800 €, 1.225 € seis meses y luego 1.080 €. Dura de 4 meses a 2 años y hay que pedirlo en 15 días hábiles.',
+    fecha: '2026-12-16',
+    segundos: 55,
+    paginas: ['/guias/', '/guias/cuanto-se-cobra-de-paro/', '/actualidad/paro-noviembre-2026/', '/guias/sueldo-bruto-a-neto/', '/guias/fondo-de-emergencia/', '/guias/pagas-extra-prorrateadas/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-irav-noviembre',
     titulo: '¿Cuánto te pueden subir el alquiler? Máximo un 2 %',
     descripcion: 'El INE rebaja el IPC de noviembre de 2026 al 4 % y el índice de alquileres (IRAV) baja al 2,32 %, pero manda el tope del 2 % hasta finales de 2027: sin tu acuerdo, el casero no puede subirte más, aunque tu contrato diga IPC. En un alquiler de 900 €, 18 € más al mes (con el IPC serían 36). Y las pensiones suben un 3,5 % en enero.',
