@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-bce-sube-tipos',
+    titulo: 'El BCE sube los tipos al 2,75 %: qué pasa con tu hipoteca',
+    descripcion: 'El Banco Central Europeo sube los tipos 0,25 puntos el 17 de diciembre de 2026, la tercera subida del año, por la inflación de la energía. El euríbor ya lo esperaba y está en el 3,3 %: con 150.000 € a 25 años, la cuota es unos 90 € más alta que hace un año, y cada cuarto de punto más son otros 21 € al mes. A cambio, depósitos y letras del Tesoro deberían pagar algo más.',
+    fecha: '2026-12-17',
+    segundos: 51,
+    paginas: ['/actualidad/', '/actualidad/bce-tipos-diciembre-2026/', '/actualidad/euribor-noviembre-2026/', '/actualidad/bce-tipos-octubre-2026/', '/guias/que-es-el-euribor/', '/guias/como-se-calcula-la-cuota-de-la-hipoteca/', '/guias/hipoteca-fija-variable-o-mixta/', '/guias/depositos-y-cuentas-remuneradas/', '/calculadoras/hipoteca/'],
+  },
+  {
     slug: 'manuel-cuanto-se-cobra-paro',
     titulo: '¿Cuánto se cobra de paro? El cálculo en un minuto',
     descripcion: 'El SEPE hace la media de tu base de cotización de los últimos 6 meses y paga el 70 % el primer medio año y el 60 % después, con topes de 2026: máximo 1.225 € sin hijos, 1.400 € con uno y 1.575 € con dos o más, y mínimo 560 €. Con una base de 1.800 €, 1.225 € seis meses y luego 1.080 €. Dura de 4 meses a 2 años y hay que pedirlo en 15 días hábiles.',
