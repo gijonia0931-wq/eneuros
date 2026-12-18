@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-duracion-alquiler',
+    titulo: '¿Te pueden echar del piso al año? Cuánto dura un alquiler',
+    descripcion: 'Si es tu vivienda habitual, el contrato de alquiler se renueva solo cada año hasta los 5 años (7 si el casero es una empresa) y, si nadie avisa, hasta 3 años más: el casero tiene que avisar con 4 meses y tú con 2. Puedes irte desde el sexto mes avisando con 30 días; solo pagas indemnización si el contrato la pacta (con 850 € y año y medio por delante, 1.275 €).',
+    fecha: '2026-12-18',
+    segundos: 54,
+    paginas: ['/guias/', '/guias/duracion-contrato-alquiler/', '/guias/fianza-del-alquiler/', '/guias/actualizar-alquiler-ipc/', '/guias/cuanto-alquiler-puedo-pagar/', '/actualidad/decretos-vivienda-convalidacion/', '/actualidad/indemnizacion-no-renovar-alquiler/', '/calculadoras/alquiler-ipc/'],
+  },
+  {
     slug: 'manuel-bce-sube-tipos',
     titulo: 'El BCE sube los tipos al 2,75 %: qué pasa con tu hipoteca',
     descripcion: 'El Banco Central Europeo sube los tipos 0,25 puntos el 17 de diciembre de 2026, la tercera subida del año, por la inflación de la energía. El euríbor ya lo esperaba y está en el 3,3 %: con 150.000 € a 25 años, la cuota es unos 90 € más alta que hace un año, y cada cuarto de punto más son otros 21 € al mes. A cambio, depósitos y letras del Tesoro deberían pagar algo más.',
