@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-fin-rebaja-gasolina',
+    titulo: '¿Sube la gasolina el 1 de enero? Se acaba la rebaja de 20 céntimos',
+    descripcion: 'La rebaja de 20 céntimos por litro en el Impuesto sobre Hidrocarburos termina el 31 de diciembre de 2026. Si no se prorroga, con el IVA el litro sube unos 24 céntimos: la gasolina pasaría de 1,44 € a casi 1,69 €, un depósito de 50 litros costaría 12 € más y quien llena dos al mes pagaría unos 290 € más al año. El Gobierno en funciones prevé alargarla en enero, pero aún no hay nada en el BOE.',
+    fecha: '2026-12-19',
+    segundos: 53,
+    paginas: ['/actualidad/', '/actualidad/fin-rebaja-carburantes-enero-2027/', '/actualidad/rebajas-fiscales-energia-coste-2026/', '/actualidad/precio-carburantes-noviembre-2026/', '/datos/'],
+  },
+  {
     slug: 'manuel-duracion-alquiler',
     titulo: '¿Te pueden echar del piso al año? Cuánto dura un alquiler',
     descripcion: 'Si es tu vivienda habitual, el contrato de alquiler se renueva solo cada año hasta los 5 años (7 si el casero es una empresa) y, si nadie avisa, hasta 3 años más: el casero tiene que avisar con 4 meses y tú con 2. Puedes irte desde el sexto mes avisando con 30 días; solo pagas indemnización si el contrato la pacta (con 850 € y año y medio por delante, 1.275 €).',
