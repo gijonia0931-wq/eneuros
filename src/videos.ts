@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-loteria-navidad-hacienda',
+    titulo: '¿Cuánto te quita Hacienda del Gordo de Navidad?',
+    descripcion: 'Hacienda deja libres los primeros 40.000 € de cada décimo y se queda el 20 % del resto. Del Gordo (400.000 € al décimo) se lleva 72.000 € y te llegan 328.000 €; del segundo, 108.000 €, y del tercero, 48.000 €. Del cuarto premio para abajo no pagas nada. Un décimo compartido entre cuatro: 82.000 € para cada uno, identificando a todos al cobrar.',
+    fecha: '2026-12-20',
+    segundos: 51,
+    paginas: ['/actualidad/', '/actualidad/loteria-navidad-2026-cuanto-se-queda-hacienda/', '/actualidad/pagar-menos-irpf-antes-31-diciembre-2026/', '/guias/tramos-irpf/', '/guias/depositos-y-cuentas-remuneradas/', '/calculadoras/interes-compuesto/'],
+  },
+  {
     slug: 'manuel-fin-rebaja-gasolina',
     titulo: '¿Sube la gasolina el 1 de enero? Se acaba la rebaja de 20 céntimos',
     descripcion: 'La rebaja de 20 céntimos por litro en el Impuesto sobre Hidrocarburos termina el 31 de diciembre de 2026. Si no se prorroga, con el IVA el litro sube unos 24 céntimos: la gasolina pasaría de 1,44 € a casi 1,69 €, un depósito de 50 litros costaría 12 € más y quien llena dos al mes pagaría unos 290 € más al año. El Gobierno en funciones prevé alargarla en enero, pero aún no hay nada en el BOE.',
