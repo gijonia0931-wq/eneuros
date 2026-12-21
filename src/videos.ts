@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-plan-de-pensiones',
+    titulo: '¿Cuánto te ahorra un plan de pensiones?',
+    descripcion: 'Puedes aportar hasta 1.500 € al año (hasta 10.000 € si tu empresa aporta a un plan de empleo) y se resta de tu base del IRPF: con un tipo marginal del 30 %, 1.500 € te ahorran 450 € en la renta. Pero al sacarlo tributa como un sueldo, el dinero queda bloqueado hasta la jubilación (o 10 años, paro de larga duración o enfermedad grave) y compensa si lo sacas poco a poco y con comisiones bajas.',
+    fecha: '2026-12-21',
+    segundos: 56,
+    paginas: ['/guias/', '/guias/plan-de-pensiones/', '/actualidad/pagar-menos-irpf-antes-31-diciembre-2026/', '/guias/tramos-irpf/', '/guias/interes-compuesto/', '/calculadoras/interes-compuesto/'],
+  },
+  {
     slug: 'manuel-loteria-navidad-hacienda',
     titulo: '¿Cuánto te quita Hacienda del Gordo de Navidad?',
     descripcion: 'Hacienda deja libres los primeros 40.000 € de cada décimo y se queda el 20 % del resto. Del Gordo (400.000 € al décimo) se lleva 72.000 € y te llegan 328.000 €; del segundo, 108.000 €, y del tercero, 48.000 €. Del cuarto premio para abajo no pagas nada. Un décimo compartido entre cuatro: 82.000 € para cada uno, identificando a todos al cobrar.',
