@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-prorroga-rebaja-gasolina',
+    titulo: '¿Sube la gasolina el 1 de enero? La rebaja se prorroga, pero baja a 15 céntimos',
+    descripcion: 'El Gobierno prorroga hasta el 31 de enero de 2027 la rebaja del impuesto de los carburantes: 15 céntimos por litro en la gasolina (antes 20) y 20 en el diésel. Con el IVA, la gasolina sube unos 6 céntimos el litro, unos 3 € más por depósito de 50 litros; el diésel no cambia. Sin la prórroga habría sido 9 € y 12 € más por depósito. El bono social eléctrico sigue en el 42,5 % y el 57,5 % y no se puede cortar la luz a hogares vulnerables.',
+    fecha: '2026-12-22',
+    segundos: 53,
+    paginas: ['/actualidad/', '/actualidad/prorroga-rebaja-carburantes-enero-2027/', '/actualidad/fin-rebaja-carburantes-enero-2027/', '/actualidad/precio-carburantes-noviembre-2026/', '/guias/pvpc-o-mercado-libre/', '/datos/'],
+  },
+  {
     slug: 'manuel-plan-de-pensiones',
     titulo: '¿Cuánto te ahorra un plan de pensiones?',
     descripcion: 'Puedes aportar hasta 1.500 € al año (hasta 10.000 € si tu empresa aporta a un plan de empleo) y se resta de tu base del IRPF: con un tipo marginal del 30 %, 1.500 € te ahorran 450 € en la renta. Pero al sacarlo tributa como un sueldo, el dinero queda bloqueado hasta la jubilación (o 10 años, paro de larga duración o enfermedad grave) y compensa si lo sacas poco a poco y con comisiones bajas.',
