@@ -4,6 +4,8 @@ description: "La rebaja de 20 céntimos por litro en gasolina y diésel termina 
 date: 2026-12-19
 ---
 
+> **Actualización 22 de diciembre:** el Consejo de Ministros del 21 de diciembre prorrogó la rebaja hasta el 31 de enero de 2027, con **15 céntimos en la gasolina y 20 en el gasóleo**. Te lo contamos en [la rebaja de la gasolina se prorroga en enero, pero baja a 15 céntimos](/actualidad/prorroga-rebaja-carburantes-enero-2027/).
+
 Repostar nunca había estado tan barato desde el verano. Según el **Boletín Petrolero de la Unión Europea** publicado el jueves 17 de diciembre, el litro de gasolina 95 cuesta de media **1,445 €** en España y el de gasóleo **1,659 €**. La gasolina lleva once semanas seguidas bajando y acumula una caída del **25,5 %** desde finales de septiembre.
 
 Pero hay una fecha marcada en rojo: **el 31 de diciembre de 2026 se acaba la rebaja de 20 céntimos por litro** del Impuesto sobre Hidrocarburos. Si nadie la prorroga, el 1 de enero el litro subirá de golpe unos **24 céntimos**, y no por el petróleo, sino por los impuestos. Te contamos qué se sabe, qué puede pasar y cuánto te juegas en euros.
@@ -92,7 +94,7 @@ No. Va incluida en el precio del surtidor.
 - El Gobierno en funciones prevé prorrogarla en enero, según EFE, y podría aprobarlo el **lunes 21 de diciembre**. Aún no hay nada en el BOE.
 - La gasolina está en **1,445 €/l** y el diésel en **1,659 €/l** (Boletín Petrolero de la UE, 17 de diciembre), en mínimos desde el verano.
 
-Actualizaremos esta noticia cuando haya decisión.
+**Ya hay decisión:** la rebaja se prorroga en enero (15 céntimos la gasolina, 20 el gasóleo). Lo explicamos en [esta noticia](/actualidad/prorroga-rebaja-carburantes-enero-2027/).
 
 ## Fuentes
 
