@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-bono-social-luz',
+    titulo: '¿Te toca el bono social de la luz? Hasta un 57,5 % de descuento',
+    descripcion: 'El bono social eléctrico descuenta un 42,5 % de la factura a los consumidores vulnerables y un 57,5 % a los vulnerables severos, al menos hasta el 31 de enero de 2027. Lo pueden pedir las familias numerosas, quien cobra el Ingreso Mínimo Vital, los pensionistas con la pensión mínima y los hogares con poca renta (hasta 12.600 € una persona sola o 23.520 € una pareja con dos hijos). Con 60 € al mes de factura con descuento, te ahorras 25,50 € al mes, unos 300 € al año. Solo con PVPC y una comercializadora de referencia.',
+    fecha: '2026-12-23',
+    segundos: 57,
+    paginas: ['/guias/', '/guias/bono-social-electrico/', '/guias/pvpc-o-mercado-libre/', '/guias/como-leer-la-factura-de-la-luz/', '/actualidad/prorroga-rebaja-carburantes-enero-2027/', '/calculadoras/factura-luz/'],
+  },
+  {
     slug: 'manuel-prorroga-rebaja-gasolina',
     titulo: '¿Sube la gasolina el 1 de enero? La rebaja se prorroga, pero baja a 15 céntimos',
     descripcion: 'El Gobierno prorroga hasta el 31 de enero de 2027 la rebaja del impuesto de los carburantes: 15 céntimos por litro en la gasolina (antes 20) y 20 en el diésel. Con el IVA, la gasolina sube unos 6 céntimos el litro, unos 3 € más por depósito de 50 litros; el diésel no cambia. Sin la prórroga habría sido 9 € y 12 € más por depósito. El bono social eléctrico sigue en el 42,5 % y el 57,5 % y no se puede cortar la luz a hogares vulnerables.',
