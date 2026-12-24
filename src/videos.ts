@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-decretos-2027',
+    titulo: '¿Qué cambia en tu bolsillo en 2027? Pensiones +3,5 %, abono a 20 € y 20 semanas de permiso',
+    descripcion: 'El Congreso convalidó el 22 de diciembre los cinco decretos del Gobierno en funciones. Las pensiones suben un 3,5 % en enero (con 1.200 € al mes, 42 € más, 588 € al año) y la mínima de jubilación llega a unos 1.019 € al mes. El abono de Cercanías sigue a 20 € al mes todo 2027 (10 € jóvenes, gratis niños). El permiso por nacimiento pasa a 20 semanas por progenitor; la semana extra se pide desde el 1 de marzo.',
+    fecha: '2026-12-24',
+    segundos: 50,
+    paginas: ['/actualidad/', '/actualidad/decretos-convalidados-pensiones-abono-permisos-2027/', '/actualidad/ipc-noviembre-2026/', '/actualidad/permiso-fallecimiento-diez-dias/', '/actualidad/limite-22-tae-creditos-consumo/', '/guias/tramos-irpf/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-bono-social-luz',
     titulo: '¿Te toca el bono social de la luz? Hasta un 57,5 % de descuento',
     descripcion: 'El bono social eléctrico descuenta un 42,5 % de la factura a los consumidores vulnerables y un 57,5 % a los vulnerables severos, al menos hasta el 31 de enero de 2027. Lo pueden pedir las familias numerosas, quien cobra el Ingreso Mínimo Vital, los pensionistas con la pensión mínima y los hogares con poca renta (hasta 12.600 € una persona sola o 23.520 € una pareja con dos hijos). Con 60 € al mes de factura con descuento, te ahorras 25,50 € al mes, unos 300 € al año. Solo con PVPC y una comercializadora de referencia.',
