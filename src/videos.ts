@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-devolver-regalos',
+    titulo: '¿Puedes devolver ese regalo? 14 días online y 3 años de garantía',
+    descripcion: 'En una tienda física, si el producto está perfecto, la ley no obliga a cambiarlo ni a devolver el dinero: manda la política de la tienda y, si anuncia un plazo, tiene que cumplirlo. En las compras por internet tienes 14 días naturales desde que te llega para devolverlo sin explicaciones, y te devuelven el dinero en otros 14 días; el envío de vuelta suele pagarlo el comprador. Si se estropea, los productos nuevos tienen 3 años de garantía y, en los 2 primeros, el fallo se presume de fábrica.',
+    fecha: '2026-12-25',
+    segundos: 52,
+    paginas: ['/guias/', '/guias/devolver-regalos-compras/', '/guias/regla-50-30-20/', '/guias/fondo-de-emergencia/', '/actualidad/limite-22-tae-creditos-consumo/', '/actualidad/ciberestafas-bancos-devolver-dinero/'],
+  },
+  {
     slug: 'manuel-decretos-2027',
     titulo: '¿Qué cambia en tu bolsillo en 2027? Pensiones +3,5 %, abono a 20 € y 20 semanas de permiso',
     descripcion: 'El Congreso convalidó el 22 de diciembre los cinco decretos del Gobierno en funciones. Las pensiones suben un 3,5 % en enero (con 1.200 € al mes, 42 € más, 588 € al año) y la mínima de jubilación llega a unos 1.019 € al mes. El abono de Cercanías sigue a 20 € al mes todo 2027 (10 € jóvenes, gratis niños). El permiso por nacimiento pasa a 20 semanas por progenitor; la semana extra se pide desde el 1 de marzo.',
