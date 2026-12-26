@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-cuota-autonomos-2027',
+    titulo: 'Cuota de autónomos 2027: cuánto pagarás desde enero',
+    descripcion: 'Las tablas de cotización de los autónomos se prorrogan otro año: mismos 15 tramos y mismas bases. Pero el MEI sube del 0,9 % al 1 % y lo paga entero el autónomo, así que la cuota mínima pasa de 205,88 € a 206,53 € al mes. Con unos rendimientos de 1.250 € al mes pagarás 300,51 € (95 céntimos más); en el tramo más alto, 609,28 €. Los 474 € solo afectan a los autónomos societarios y aún son provisionales. La tarifa plana sigue en 80 €.',
+    fecha: '2026-12-26',
+    segundos: 54,
+    paginas: ['/actualidad/', '/actualidad/cuota-autonomos-2027/', '/actualidad/decretos-convalidados-pensiones-abono-permisos-2027/', '/guias/tramos-irpf/', '/guias/fondo-de-emergencia/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-devolver-regalos',
     titulo: '¿Puedes devolver ese regalo? 14 días online y 3 años de garantía',
     descripcion: 'En una tienda física, si el producto está perfecto, la ley no obliga a cambiarlo ni a devolver el dinero: manda la política de la tienda y, si anuncia un plazo, tiene que cumplirlo. En las compras por internet tienes 14 días naturales desde que te llega para devolverlo sin explicaciones, y te devuelven el dinero en otros 14 días; el envío de vuelta suele pagarlo el comprador. Si se estropea, los productos nuevos tienen 3 años de garantía y, en los 2 primeros, el fallo se presume de fábrica.',
