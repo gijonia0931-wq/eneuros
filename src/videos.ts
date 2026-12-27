@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-finiquito',
+    titulo: 'Antes de firmar el finiquito, mira esto: cómo se calcula con un ejemplo',
+    descripcion: 'El finiquito se cobra siempre, aunque te vayas tú: los días trabajados del último mes, las vacaciones no disfrutadas y la parte generada de las pagas extra. Ejemplo: con 1.800 € brutos al mes en 14 pagas y un contrato temporal que acaba el 15 de abril tras dos años, te deben 900 € de días trabajados, 338 € de vacaciones, 1.036 € de pagas extra y 1.657 € de indemnización (12 días por año): 3.931 € brutos. En un despido objetivo son 20 días por año y en uno improcedente, 33. Si algo no cuadra, firma «no conforme».',
+    fecha: '2026-12-27',
+    segundos: 56,
+    paginas: ['/guias/', '/guias/como-calcular-el-finiquito/', '/guias/cuanto-se-cobra-de-paro/', '/guias/pagas-extra-prorrateadas/', '/guias/sueldo-bruto-a-neto/', '/guias/retenciones-irpf-nomina/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-cuota-autonomos-2027',
     titulo: 'Cuota de autónomos 2027: cuánto pagarás desde enero',
     descripcion: 'Las tablas de cotización de los autónomos se prorrogan otro año: mismos 15 tramos y mismas bases. Pero el MEI sube del 0,9 % al 1 % y lo paga entero el autónomo, así que la cuota mínima pasa de 205,88 € a 206,53 € al mes. Con unos rendimientos de 1.250 € al mes pagarás 300,51 € (95 céntimos más); en el tramo más alto, 609,28 €. Los 474 € solo afectan a los autónomos societarios y aún son provisionales. La tarifa plana sigue en 80 €.',
