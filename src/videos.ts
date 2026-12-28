@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-nomina-enero-2027',
+    titulo: 'Así cambia tu nómina en enero de 2027: salario mínimo, MEI y tope de cotización',
+    descripcion: 'El salario mínimo sube a 1.286 € brutos en 14 pagas y quien lo cobra deja de tener retención de IRPF: unos 60 € netos más al mes. El MEI, la cotización extra para las pensiones, pasa del 0,15 % al 0,17 % para el trabajador: con 2.000 € de base, 40 céntimos más al mes. Y el tope de cotización sube de 5.101,20 € a 5.341,20 € (borrador), así que con 80.000 € al año se pagan unos 17 € más al mes. Con 30.000 € al año, la nómina de enero será prácticamente igual.',
+    fecha: '2026-12-28',
+    segundos: 48,
+    paginas: ['/actualidad/', '/actualidad/nomina-enero-2027-que-cambia/', '/actualidad/salario-minimo-2027-boe/', '/actualidad/irpf-salario-minimo-2027/', '/guias/sueldo-bruto-a-neto/', '/guias/retenciones-irpf-nomina/', '/calculadoras/sueldo-neto/'],
+  },
+  {
     slug: 'manuel-finiquito',
     titulo: 'Antes de firmar el finiquito, mira esto: cómo se calcula con un ejemplo',
     descripcion: 'El finiquito se cobra siempre, aunque te vayas tú: los días trabajados del último mes, las vacaciones no disfrutadas y la parte generada de las pagas extra. Ejemplo: con 1.800 € brutos al mes en 14 pagas y un contrato temporal que acaba el 15 de abril tras dos años, te deben 900 € de días trabajados, 338 € de vacaciones, 1.036 € de pagas extra y 1.657 € de indemnización (12 días por año): 3.931 € brutos. En un despido objetivo son 20 días por año y en uno improcedente, 33. Si algo no cuadra, firma «no conforme».',
