@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-cambiar-hipoteca-banco',
+    titulo: '¿Pagas mucho de hipoteca? Cámbiala de banco sin permiso del tuyo',
+    descripcion: 'Con la subrogación, otro banco se queda tu hipoteca: te da una oferta vinculante y tu banco tiene 15 días naturales para igualarla; si no lo hace, te vas. La comisión máxima en una variable es del 0,25 % los 3 primeros años (o 0,15 % los 5 primeros) y después 0 €; pasar de variable a fijo cuesta como mucho un 0,05 %. No se paga impuesto de AJD y notaría y registro, normalmente, los paga el banco. Con 150.000 € a 20 años, bajar del 4,3 % al 3,9 % son 32 € menos al mes.',
+    fecha: '2026-12-29',
+    segundos: 53,
+    paginas: ['/guias/', '/guias/cambiar-hipoteca-de-banco/', '/guias/hipoteca-fija-variable-o-mixta/', '/guias/amortizar-hipoteca-cuota-o-plazo/', '/guias/que-es-el-euribor/', '/actualidad/euribor-noviembre-2026/', '/calculadoras/hipoteca/'],
+  },
+  {
     slug: 'manuel-nomina-enero-2027',
     titulo: 'Así cambia tu nómina en enero de 2027: salario mínimo, MEI y tope de cotización',
     descripcion: 'El salario mínimo sube a 1.286 € brutos en 14 pagas y quien lo cobra deja de tener retención de IRPF: unos 60 € netos más al mes. El MEI, la cotización extra para las pensiones, pasa del 0,15 % al 0,17 % para el trabajador: con 2.000 € de base, 40 céntimos más al mes. Y el tope de cotización sube de 5.101,20 € a 5.341,20 € (borrador), así que con 80.000 € al año se pagan unos 17 € más al mes. Con 30.000 € al año, la nómina de enero será prácticamente igual.',
