@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-ipc-diciembre',
+    titulo: 'La inflación baja al 3,5 % en diciembre: así te afecta en euros',
+    descripcion: 'El IPC adelantado de diciembre de 2026 baja al 3,5 %, cinco décimas menos que en noviembre y la tasa más baja desde junio, sobre todo por los carburantes. Lo que hace un año costaba 100 € hoy cuesta 103,50 €, y 10.000 € parados al 0 % pierden unos 340 € de poder de compra en un año. El alquiler no se actualiza con este dato (cuenta el definitivo del 14 de enero) y sin acuerdo el tope sigue en el 2 %. Las pensiones de 2027 ya tienen su subida: un 3,5 %.',
+    fecha: '2026-12-30',
+    segundos: 52,
+    paginas: ['/actualidad/', '/actualidad/ipc-diciembre-2026/', '/actualidad/ipc-noviembre-2026/', '/guias/que-es-el-ipc/', '/guias/actualizar-alquiler-ipc/', '/guias/depositos-y-cuentas-remuneradas/', '/calculadoras/alquiler-ipc/', '/calculadoras/interes-compuesto/'],
+  },
+  {
     slug: 'manuel-cambiar-hipoteca-banco',
     titulo: '¿Pagas mucho de hipoteca? Cámbiala de banco sin permiso del tuyo',
     descripcion: 'Con la subrogación, otro banco se queda tu hipoteca: te da una oferta vinculante y tu banco tiene 15 días naturales para igualarla; si no lo hace, te vas. La comisión máxima en una variable es del 0,25 % los 3 primeros años (o 0,15 % los 5 primeros) y después 0 €; pasar de variable a fijo cuesta como mucho un 0,05 %. No se paga impuesto de AJD y notaría y registro, normalmente, los paga el banco. Con 150.000 € a 20 años, bajar del 4,3 % al 3,9 % son 32 € menos al mes.',
