@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://eneuros.es/sitemap-index.xml
