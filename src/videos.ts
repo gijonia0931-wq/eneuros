@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-gastos-alquiler',
+    titulo: '¿Quién paga el IBI y la comunidad en un alquiler?',
+    descripcion: 'La comunidad y el IBI son del casero, salvo que el contrato diga por escrito que los pagas tú y ponga el importe anual. Aunque lo hayas pactado, en los cinco primeros años la comunidad solo puede subir el doble que la renta: con el tope del 2 %, un 4 % como mucho (de 70 € a 72,80 €). Luz, agua y gas con contador propio son siempre del inquilino; las pequeñas averías del día a día también, pero el termo que se rompe por viejo lo paga el casero. Y la agencia y el seguro de impago no te los pueden cobrar.',
+    fecha: '2026-12-31',
+    segundos: 51,
+    paginas: ['/guias/', '/guias/gastos-alquiler-quien-paga/', '/guias/fianza-del-alquiler/', '/guias/cuanto-alquiler-puedo-pagar/', '/guias/duracion-contrato-alquiler/', '/guias/actualizar-alquiler-ipc/', '/calculadoras/alquiler-ipc/'],
+  },
+  {
     slug: 'manuel-ipc-diciembre',
     titulo: 'La inflación baja al 3,5 % en diciembre: así te afecta en euros',
     descripcion: 'El IPC adelantado de diciembre de 2026 baja al 3,5 %, cinco décimas menos que en noviembre y la tasa más baja desde junio, sobre todo por los carburantes. Lo que hace un año costaba 100 € hoy cuesta 103,50 €, y 10.000 € parados al 0 % pierden unos 340 € de poder de compra en un año. El alquiler no se actualiza con este dato (cuenta el definitivo del 14 de enero) y sin acuerdo el tope sigue en el 2 %. Las pensiones de 2027 ya tienen su subida: un 3,5 %.',
