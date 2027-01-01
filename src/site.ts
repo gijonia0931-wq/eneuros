@@ -20,7 +20,7 @@ export const NAV = [
 export const ADSENSE = { client: 'ca-pub-5135223922581195' };
 
 // Último Euríbor a 12 meses oficial (media mensual, Banco de España). Actualizar cada mes.
-export const EURIBOR = { valor: 3.314, mes: 'noviembre de 2026' };
+export const EURIBOR = { valor: 3.335, mes: 'diciembre de 2026' };
 
 // Últimos índices del INE para actualizar alquileres (tasa anual, %). Actualizar cada mes.
 export const INDICES_ALQUILER = { ipc: 4.0, irav: 2.32, mes: 'noviembre de 2026' };
@@ -55,7 +55,7 @@ export const DATOS = [
     valor: `${EURIBOR.valor.toLocaleString('es-ES', { minimumFractionDigits: 3 })} %`,
     detalle: `Media de ${EURIBOR.mes}. Es el índice con el que se revisan la mayoría de hipotecas variables.`,
     fuente: 'Banco de España',
-    articulo: '/actualidad/euribor-noviembre-2026/',
+    articulo: '/actualidad/euribor-diciembre-2026/',
     calculadora: 'hipoteca',
   },
   {
@@ -76,18 +76,18 @@ export const DATOS = [
   },
   {
     title: 'Factura de la luz (PVPC)',
-    valor: '114,95 €',
-    detalle: 'Recibo de noviembre de 2026 de un usuario medio con tarifa regulada (4,4 kW y 366 kWh al mes).',
+    valor: '120 €',
+    detalle: 'Recibo de diciembre de 2026 de un usuario medio con tarifa regulada (4,4 kW y 366 kWh al mes), un 38 % más que hace un año.',
     fuente: 'Facua-Consumidores en Acción',
     articulo: '/actualidad/factura-luz-noviembre-2026/',
     calculadora: 'factura-luz',
   },
   {
     title: 'Gasolina 95',
-    valor: '1,729 €/l',
-    detalle: 'Precio medio en España según el Boletín Petrolero de la UE del 5 de noviembre de 2026. El diésel estaba a 1,898 €/l.',
+    valor: '1,429 €/l',
+    detalle: 'Precio medio en España según el Boletín Petrolero de la UE publicado el 31 de diciembre de 2026. El diésel estaba a 1,596 €/l. En enero la rebaja del impuesto de la gasolina baja de 20 a 15 céntimos.',
     fuente: 'Boletín Petrolero de la Unión Europea',
-    articulo: '/actualidad/precio-carburantes-noviembre-2026/',
+    articulo: '/actualidad/prorroga-rebaja-carburantes-enero-2027/',
   },
 ];
 
