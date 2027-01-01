@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-euribor-diciembre',
+    titulo: 'El euríbor cierra 2026 en el 3,335 %: tu hipoteca sube casi 90 € al mes',
+    descripcion: 'La media del euríbor de diciembre de 2026 es del 3,335 %, la más alta desde julio de 2024: dos centésimas más que en noviembre y más de un punto por encima de hace un año (2,267 %). Una hipoteca de 150.000 € a 25 años con diferencial del 1 % pasa de 732 € a 820 € al mes, unos 1.050 € más al año. El BCE subió los tipos al 2,75 % en diciembre y los analistas ven el euríbor entre el 3 % y el 3,4 % en 2027.',
+    fecha: '2027-01-01',
+    segundos: 56,
+    paginas: ['/actualidad/', '/actualidad/euribor-diciembre-2026/', '/actualidad/euribor-noviembre-2026/', '/actualidad/bce-tipos-diciembre-2026/', '/guias/que-es-el-euribor/', '/guias/como-se-calcula-la-cuota-de-la-hipoteca/', '/guias/hipoteca-fija-variable-o-mixta/', '/calculadoras/hipoteca/', '/datos/'],
+  },
+  {
     slug: 'manuel-gastos-alquiler',
     titulo: '¿Quién paga el IBI y la comunidad en un alquiler?',
     descripcion: 'La comunidad y el IBI son del casero, salvo que el contrato diga por escrito que los pagas tú y ponga el importe anual. Aunque lo hayas pactado, en los cinco primeros años la comunidad solo puede subir el doble que la renta: con el tope del 2 %, un 4 % como mucho (de 70 € a 72,80 €). Luz, agua y gas con contador propio son siempre del inquilino; las pequeñas averías del día a día también, pero el termo que se rompe por viejo lo paga el casero. Y la agencia y el seguro de impago no te los pueden cobrar.',
