@@ -12,6 +12,14 @@ export interface Reel {
 
 export const REELS: Reel[] = [
   {
+    slug: 'manuel-reclamar-al-banco',
+    titulo: '¿Tu banco te cobra de más? Así se reclama (gratis)',
+    descripcion: 'Reclamar al banco es gratis y tiene plazos por ley. Primero, por escrito al servicio de atención al cliente y guardando el justificante: el banco tiene 15 días hábiles si es de tu cuenta o tu tarjeta y un mes para lo demás. Si dice que no o no contesta, reclamas al Banco de España, con un año de plazo. Cuatro comisiones por descubierto de 35 € son 140 € que puedes pedir que te devuelvan, y un cargo con tarjeta que no reconoces se devuelve como tarde al final del día hábil siguiente.',
+    fecha: '2027-01-02',
+    segundos: 52,
+    paginas: ['/guias/', '/guias/reclamar-al-banco/', '/actualidad/ciberestafas-bancos-devolver-dinero/', '/guias/depositos-y-cuentas-remuneradas/', '/guias/tin-y-tae-diferencias/', '/guias/cambiar-hipoteca-de-banco/'],
+  },
+  {
     slug: 'manuel-euribor-diciembre',
     titulo: 'El euríbor cierra 2026 en el 3,335 %: tu hipoteca sube casi 90 € al mes',
     descripcion: 'La media del euríbor de diciembre de 2026 es del 3,335 %, la más alta desde julio de 2024: dos centésimas más que en noviembre y más de un punto por encima de hace un año (2,267 %). Una hipoteca de 150.000 € a 25 años con diferencial del 1 % pasa de 732 € a 820 € al mes, unos 1.050 € más al año. El BCE subió los tipos al 2,75 % en diciembre y los analistas ven el euríbor entre el 3 % y el 3,4 % en 2027.',
